@@ -1,0 +1,49 @@
+# Core ML
+torch>=2.1.0
+# Python 3.8 compatibility:
+# - numpy 1.26+ requires Python >=3.9
+# - scipy 1.11+ requires Python >=3.9
+# - pandas 2.1+ requires Python >=3.9
+numpy>=1.24.4; python_version < "3.9"
+numpy>=1.26.0; python_version >= "3.9"
+scipy>=1.10.1; python_version < "3.9"
+scipy>=1.11.0; python_version >= "3.9"
+pandas>=2.0.3; python_version < "3.9"
+pandas>=2.1.0; python_version >= "3.9"
+
+# Geospatial raster I/O
+rasterio>=1.3.9
+rioxarray>=0.13.4; python_version < "3.9"
+rioxarray>=0.15.0; python_version >= "3.9"
+# xarray 2023.10+ typically requires Python >=3.9
+xarray>=2022.12.0, <2023.10.0; python_version < "3.9"
+xarray>=2023.10.0; python_version >= "3.9"
+pyproj>=3.5.0; python_version < "3.9"
+pyproj>=3.6.0; python_version >= "3.9"
+
+# HRRR weather data (auto-selects AWS archive or live NCEP feed)
+# Note: on Python 3.8, the GRIB decoding stack (eccodeslib) is not available on PyPI,
+# so Herbie-based HRRR ingestion is not pip-installable. Use Python >=3.9 (recommended)
+# or conda-forge if you need HRRR features.
+herbie-data>=2023.9.0; python_version >= "3.9"
+cfgrib>=0.9.10.4; python_version >= "3.9"
+eccodes>=1.6.0; python_version >= "3.9"
+
+# Google Earth Engine
+earthengine-api>=0.1.380
+geemap>=0.28.0
+
+# HTTP / API
+requests>=2.31.0
+
+# Interpolation / spatial ops
+scikit-learn>=1.3.0
+
+# Visualisation (optional but useful for debugging)
+matplotlib>=3.7.5; python_version < "3.9"
+matplotlib>=3.8.0; python_version >= "3.9"
+# cartopy is optional and often requires system libs (GEOS/PROJ) to build.
+cartopy>=0.22.0; python_version >= "3.9"
+
+# Progress bars
+tqdm>=4.66.0

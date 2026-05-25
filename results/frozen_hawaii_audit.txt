@@ -1,0 +1,157 @@
+
+############################################################
+  FILE INVENTORY: dataset/frozen_hawaii
+############################################################
+  hrrr         41 files  1187.5 MB
+  goes         54 files  21.6 MB
+  firms         4 files  0.0 MB
+  static       20 files  4.7 MB
+  ndvi          0 files  0.0 MB
+  wfigs         4 files  0.0 MB
+
+  GOES .nc files: 54
+  NAM .grib2:     31
+  FIRMS CSV:      4
+    firms_2023-08-09_d3_-156d7500_20d8600_-156d6200_20d9600.csv: 42 rows
+    firms_2023-08-08_d3_-156d4000_20d7000_-156d2800_20d8200.csv: 6 rows
+    firms_2023-08-09_d3_-156d4000_20d7000_-156d2800_20d8200.csv: 11 rows
+    firms_2023-08-09_d3_-156d7200_20d8300_-156d5800_20d9600.csv: 52 rows
+
+  Lahaina town FIRMS (firms_2023-08-09_d3_-156d7200_20d8300_-156d5800_20d9600.csv):
+    rows=52  cols=['latitude', 'longitude', 'bright_ti4', 'scan', 'track', 'acq_date', 'acq_time', 'satellite']...
+    lat [20.851, 20.908]  lon [-156.694, -156.659]
+
+  Train pairs: 47  Val pairs: 22
+
+============================================================
+  TRAIN pair[0] lahaina_upslope_2023_g0 t0=2023-08-09T02:01:17Z
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (7/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1446  fire_px=585
+    fire_age                min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8712 mean=+0.0036  fire_px=9
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 27  / 4096
+
+============================================================
+  TRAIN pair[23] kula_2023_g1 t0=2023-08-08T12:26:17Z
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (6/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.0322  fire_px=129
+    population              min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8033 mean=+0.0047  fire_px=12
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 18  / 4096
+
+============================================================
+  TRAIN pair[46] kula_2023_g27 t0=2023-08-09T12:31:17Z
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (6/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.0752  fire_px=301
+    population              min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.9922 mean=+0.0033  fire_px=12
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 10  / 4096
+
+============================================================
+  VALIDATE step=0 t_input=2023-08-09 00:55:00 UTC
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (8/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    fire_age                min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_power         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 10  / 4096
+
+============================================================
+  VALIDATE step=1 t_input=2023-08-09 01:55:00 UTC
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (7/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    fire_age                min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8000 mean=+0.0026  fire_px=7
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 24  / 4096
+
+============================================================
+  VALIDATE step=8 t_input=2023-08-09 08:55:00 UTC
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (7/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    fire_age                min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8704 mean=+0.0053  fire_px=14
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 20  / 4096
+
+============================================================
+  VALIDATE step=17 t_input=2023-08-09 17:55:00 UTC
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (7/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_power         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 0  / 4096
+
+============================================================
+  VAL-PAIR[0] lahaina_town_2023_g0 t0=2023-08-09T02:01:17Z
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (7/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    fire_age                min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8000 mean=+0.0026  fire_px=7
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 20  / 4096
+
+============================================================
+  VAL-PAIR[21] lahaina_town_2023_g21 t0=2023-08-09T16:31:17Z
+============================================================
+  x shape: (27, 64, 64)  y shape: (1, 64, 64)
+  Channels with issues (6/27):
+    ndvi                    min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    fire_mask_t0            min=+0.0000 max=+1.0000 mean=+0.1243  fire_px=506
+    population              min=+390.0000 max=+390.0000 mean=+390.0000  CONSTANT
+    mixing_height           min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+    goes_fire_mask          min=+0.0000 max=+0.8704 mean=+0.0040  fire_px=11
+    wfigs_perimeter         min=+0.0000 max=+0.0000 mean=+0.0000  CONSTANT
+  label fire px (>0.5): 12  / 4096
+
+============================================================
+  RAW assembler (no resize) @ 2023-08-09 08:01:17 UTC
+============================================================
+  shape (27, 27, 28)  goes fire px: 3
+  firms fire px: 94
+  wind_u: min=-4.655 max=-1.132 mean=-3.198
+
+Done.

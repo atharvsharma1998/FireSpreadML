@@ -1,0 +1,5 @@
+# NASA FIRMS MAP key (free): https://firms.modaps.eosdis.nasa.gov/api/map_key/
+# Paste your 32-character hex key on the next line, then save as firms_key.txt
+#
+# This is NOT the same as an Earthdata / NASA login token (key.txt).
+196cea365180b347e7a75588bb154ae0

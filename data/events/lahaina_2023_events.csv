@@ -1,0 +1,4 @@
+fire_id,bbox_w,bbox_s,bbox_e,bbox_n,start_utc,end_utc,notes
+lahaina_town_2023,-156.72,20.83,-156.58,20.96,2023-08-09T00:55:00Z,2023-08-09T18:30:00Z,AG/FSRI window: 14:55 HST Aug8 to 08:30 HST Aug9
+lahaina_upslope_2023,-156.75,20.86,-156.62,20.96,2023-08-08T16:30:00Z,2023-08-08T22:00:00Z,Lahainaluna morning brush fire
+kula_2023,-156.40,20.70,-156.28,20.82,2023-08-08T10:22:00Z,2023-08-08T20:00:00Z,Kula upcountry Aug 8

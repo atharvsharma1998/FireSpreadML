@@ -1,0 +1,31 @@
+# Per-channel normalization statistics
+# Computed from 200 fire events (seed=42)
+# Source: data/events/train_events.csv
+# Generated: 2026-05-09 21:22 UTC
+#
+# Paste the dict below into config.py → CHANNEL_STATS
+
+CHANNEL_STATS = {
+    "wind_u":                (   1.195,    2.533),
+    "wind_v":                (  -0.113,    2.395),
+    "wind_speed":            (   3.609,    1.836),
+    "temp_2m":               ( 283.751,   16.174),
+    "rh_2m":                 (  49.376,   19.660),
+    "precip_24h":            (   0.228,    0.420),
+    "vpd":                   (   1.092,    1.114),
+    "ndvi":                  (   0.300,    0.000),
+    "fuel_model":            (  55.907,   62.661),
+    "canopy_cover":          (  47.026,   34.132),
+    "canopy_height":         (   9.143,    7.093),
+    "elevation":             ( 768.746,  720.188),
+    "slope":                 (   4.903,    4.793),
+    "aspect":                ( 180.717,  105.314),
+    "fire_mask_t0":          (   0.000,    0.004),
+    "fire_age":              (   0.000,    0.000),
+    "building_density":      (   0.030,    0.172),
+    "road_density":          (   0.081,    0.273),
+    "population":            (  10.000,    0.000),
+    "kbdi":                  ( 437.917,  128.482),
+    "dead_fuel_1h":          (  10.014,    4.460),
+    "live_fuel_moisture":    (  75.378,   11.042),
+}

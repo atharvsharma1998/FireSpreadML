@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caches and Datasets
+cache/
+dataset/
+data/static/
+*.pdf
+*.zip
+*.tar.gz
+
+# Credentials & Keys (Crucial for security!)
+firms_key.txt
+key.txt
+
+# Local Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# Large PyTorch checkpoints / Model Weights
+checkpoints/
+runs/
+
+# IDE, OS & Agent Files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+.gemini/
+.claude/
+scratch/
+
+# Keep outputs in results, but ignore local logs
+results/*.log
