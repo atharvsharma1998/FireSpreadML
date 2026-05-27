@@ -28,7 +28,7 @@ A critical challenge in training and validating satellite-driven wildfire models
 
 ### Real-Life Satellite Evidence of the "Blind Spot"
 
-Below are real satellite observations captured during the disaster demonstrating this occlusion. Because infrared heat radiation cannot penetrate thick, high-altitude aerosol and ash columns, **the geostationary satellite was completely blinded and recorded zero active fire pixels over Lahaina Town during the peak of the conflagration.**
+Below are real satellite observations captured during the disaster. While human-enhanced visual composites (like the ones below) reveal the fire's glow beneath the smoke, the **automated raw data arrays (FDCC fire masks) fed into ML models were effectively blinded**, registering zero high-confidence fire pixels during the peak conflagration due to the thick smoke canopy being misclassified as regular clouds.
 
 #### 1. GOES-18 Day Land Cloud Fire RGB (August 8, 2023)
 This animation clearly shows the massive, opaque gray-brown smoke plume streaming westward from Lahaina over the Pacific Ocean. The thick smoke completely obscures the urban conflagration beneath it from the satellite's view.
@@ -43,9 +43,9 @@ The VIIRS instrument, capturing visible light at night, shows the intense glow o
 ### Why the Satellite Appears "Stable" and "Blind":
 
 1. **Coarse Geostationary Resolution (2 km vs. 100 meters):**
-   Geostationary weather satellites (like GOES-18) orbit at **35,786 km** above the Equator. Their active fire detection (FDC) algorithm operates on thermal infrared channels with a coarse spatial resolution of **2 km per pixel** (which stretches to ~2.5–3 km at Hawaii's steep oblique viewing angle). Since Lahaina Town is only ~3 km long and ~1 km wide, **the entire city fits inside just 1 to 2 GOES pixels**. Fine-grained block-by-block fire spread is completely averaged out within these large pixels, causing the detections to look like a static, stable square.
-2. **Severe Smoke Occlusion (Satellite Blindness):**
-   During the afternoon of August 8, hurricane-force downslope trade winds (80+ mph) created a massive, dense smoke column. As seen in the GOES-18 animations above, the thick trade-wind-driven smoke column blanketed the coast, blocking infrared thermal emissions from reaching the satellite sensors.
+   Geostationary weather satellites (like GOES-18) orbit at **35,786 km** above the Equator. Their sensors have a coarse spatial resolution of **2 km per pixel** (stretching to ~2.5–3 km at Hawaii's viewing angle). Since Lahaina Town is only ~3 km long, **the entire disaster zone fits inside just 1 to 2 satellite pixels**. Even though you can see a bright red hotspot in the GIF above, it remains a single static "block." Fine-grained, street-by-street fire spread is impossible to track, causing the satellite detection footprint to look artificially stable.
+2. **Severe Smoke Occlusion & Algorithm Failure:**
+   During the afternoon of August 8, hurricane-force downslope winds created a massive, dense smoke column (clearly visible as the gray-brown plume in the GIF). While special multispectral composites can force the fire glow to be visible to the human eye, **the automated thermal anomaly algorithms (which generate the raw 1s and 0s for ML models) aggressively filter out these pixels**, misclassifying the thick smoke as cold cloud tops. As a result, the "data view" of the fire drops to zero.
 3. **The ML Model's Causal Physical Advantage:**
    Our model runs a fully causal, autoregressive simulation driven by local wind vectors (NAM weather model), terrain slope, and high-resolution building/vegetation density. By simulating the physical conflagration rather than relying on real-time satellite views, the model successfully breaches the urban WUI interface and predicts the actual footprint of the disaster, bypassing satellite blindness.
 
