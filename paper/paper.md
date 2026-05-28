@@ -8,7 +8,7 @@ tags:
   - satellite occlusion
 authors:
   - name: Atharv Sharma
-    orcid: 0000-0000-0000-0000
+    orcid: 0009-0007-8257-8461
     affiliation: 1
 affiliations:
  - name: Independent Researcher
