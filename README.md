@@ -131,28 +131,4 @@ fire_spread_ml/
 
 ---
 
-## How to Push to Your GitHub
 
-Since this codebase is stored locally, here is how you can push it to your own GitHub repository:
-
-1. **Create a new, empty repository on GitHub** (do not initialize with a README or license).
-2. **Initialize git, add the remote, and push:**
-   ```bash
-   # Initialize git repository
-   git init
-
-   # Add all files (respecting the pre-configured .gitignore)
-   git add .
-
-   # Commit files
-   git commit -m "Initial commit: Wildfire Spread ML Maui Reconstruction"
-
-   # Rename branch to main
-   git branch -M main
-
-   # Link to your GitHub repository
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-
-   # Push to GitHub
-   git push -u origin main
-   ```
